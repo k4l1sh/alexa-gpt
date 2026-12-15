@@ -7,7 +7,7 @@
                     "summary": "ChatGPT in Alexa",
                     "description": "Alexa skill that uses the OpenAI API to generate responses from the ChatGPT model",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, open chat bot"
                     ],
                     "keywords": []
                 },
@@ -16,7 +16,7 @@
                     "summary": "ChatGPT in Alexa",
                     "description": "Alexa skill that uses the OpenAI API to generate responses from the ChatGPT model",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, open chat bot"
                     ],
                     "keywords": []
                 },
@@ -25,7 +25,7 @@
                     "summary": "ChatGPT in Alexa",
                     "description": "Alexa skill that uses the OpenAI API to generate responses from the ChatGPT model",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, open chat bot"
                     ],
                     "keywords": []
                 },
@@ -34,7 +34,7 @@
                     "summary": "ChatGPT in Alexa",
                     "description": "Alexa skill that uses the OpenAI API to generate responses from the ChatGPT model",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, open chat bot"
                     ],
                     "keywords": []
                 },
@@ -43,7 +43,7 @@
                     "summary": "ChatGPT in Alexa",
                     "description": "Alexa skill that uses the OpenAI API to generate responses from the ChatGPT model",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, open chat bot"
                     ],
                     "keywords": []
                 },
@@ -52,7 +52,7 @@
                     "summary": "ChatGPT en Alexa",
                     "description": "Skill de Alexa que utiliza la API de OpenAI para generar respuestas desde el modelo ChatGPT",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, abre chat bot"
                     ],
                     "keywords": []
                 },
@@ -61,7 +61,7 @@
                     "summary": "ChatGPT en Alexa",
                     "description": "Skill de Alexa que utiliza la API de OpenAI para generar respuestas desde el modelo ChatGPT",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, abre chat bot"
                     ],
                     "keywords": []
                 },
@@ -70,7 +70,7 @@
                     "summary": "ChatGPT en Alexa",
                     "description": "Skill de Alexa que utiliza la API de OpenAI para generar respuestas desde el modelo ChatGPT",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, abre chat bot"
                     ],
                     "keywords": []
                 },
@@ -79,7 +79,7 @@
                     "summary": "ChatGPT dans Alexa",
                     "description": "Skill Alexa qui utilise l'API OpenAI pour générer des réponses à partir du modèle ChatGPT",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, ouvre chat bot"
                     ],
                     "keywords": []
                 },
@@ -88,7 +88,7 @@
                     "summary": "ChatGPT dans Alexa",
                     "description": "Skill Alexa qui utilise l'API OpenAI pour générer des réponses à partir du modèle ChatGPT",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, ouvre chat bot"
                     ],
                     "keywords": []
                 },
@@ -97,7 +97,7 @@
                     "summary": "Alexaの中のChatGPT",
                     "description": "OpenAI APIを使用してChatGPTモデルからの応答を生成するAlexaスキル",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "アレクサ、chat botを開いて"
                     ],
                     "keywords": []
                 },
@@ -106,7 +106,7 @@
                     "summary": "ChatGPT in Alexa",
                     "description": "Alexa-Skill, der die OpenAI-API verwendet, um Antworten vom ChatGPT-Modell zu generieren",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, öffne chat bot"
                     ],
                     "keywords": []
                 },
@@ -115,7 +115,7 @@
                     "summary": "ChatGPT in Alexa",
                     "description": "Skill di Alexa che utilizza l'API di OpenAI per generare risposte dal modello ChatGPT",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, apri chat bot"
                     ],
                     "keywords": []
                 },
@@ -124,7 +124,7 @@
                     "summary": "Alexa में ChatGPT",
                     "description": "Alexa कौशल जो OpenAI API का उपयोग करके ChatGPT मॉडल से प्रतिक्रियाएं उत्पन्न करता है",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, chat bot खोलो"
                     ],
                     "keywords": []
                 },
@@ -133,7 +133,7 @@
                     "summary": "ChatGPT na Alexa",
                     "description": "Skill Alexa que usa a API da OpenAI para gerar respostas a partir do modelo ChatGPT",
                     "examplePhrases": [
-                        "Alexa chat"
+                        "Alexa, abrir chat bot"
                     ],
                     "keywords": []
                 }
@@ -144,11 +144,11 @@
         },
         "apis": {
             "custom": {
-				"endpoint": {
-					"sourceDir": "lambda",
-					"uri": "ask-custom-helloworld-classes-default"
-				}
-			}
+                "endpoint": {
+                    "sourceDir": "lambda",
+                    "uri": "ask-custom-helloworld-classes-default"
+                }
+            }
         },
         "manifestVersion": "1.0"
     }

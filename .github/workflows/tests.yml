@@ -1,0 +1,35 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        # 3.8 is what Alexa-hosted skills run. 3.13 is what ask-resources.json asks for.
+        python: ["3.8", "3.13"]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -r lambda/requirements.txt
+      - run: python -m unittest discover -s tests -v
+
+  no-api-keys:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - name: Look for API keys in the code
+        run: |
+          if git grep -lIE '(^|[^A-Za-z0-9])sk-[A-Za-z0-9_-]{20,}'; then
+            echo "::error::There is an API key in the files above. Revoke it first, then remove it."
+            exit 1
+          fi
