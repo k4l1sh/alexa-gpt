@@ -1,7 +1,7 @@
 {
     "interactionModel": {
         "languageModel": {
-            "invocationName": "chat",
+            "invocationName": "chat bot",
             "intents": [
                 {
                     "name": "GptQueryIntent",
@@ -13,6 +13,17 @@
                     ],
                     "samples": [
                         "{query}"
+                    ]
+                },
+                {
+                    "name": "ClearContextIntent",
+                    "slots": [],
+                    "samples": [
+                        "borra la conversación",
+                        "borrar la conversación",
+                        "borra el historial",
+                        "empieza una conversación nueva",
+                        "olvida nuestra conversación"
                     ]
                 },
                 {

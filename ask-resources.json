@@ -13,8 +13,8 @@
       "skillInfrastructure": {
         "type": "@ask-cli/lambda-deployer",
         "userConfig": {
-          "runtime": "python3.9",
-          "handler": "lambda_function",
+          "runtime": "python3.13",
+          "handler": "lambda_function.lambda_handler",
           "awsRegion": "us-east-1"
         }
       }
